@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#1E4D40" />
-    <link rel="icon" type="image/png" href="/src/assets/images/logo.png" />
-    <link rel="apple-touch-icon" href="/src/assets/images/logo.png" />
+    <link rel="icon" type="image/png" href="./src/assets/images/logo.png" />
+    <link rel="apple-touch-icon" href="./src/assets/images/logo.png" />
     <title>Clínica Integral Fortaleza | Bienestar y Orientación</title>
     <meta
       name="description"
@@ -20,7 +20,7 @@
       property="og:description"
       content="Orientación confidencial y programas residenciales y ambulatorios de bienestar integral en Chile. Solicita evaluación inicial con nuestro equipo."
     />
-    <meta property="og:image" content="/assets/aistudio/foto-3_71eeb97e.jpeg" />
+    <meta property="og:image" content="./assets/aistudio/foto-3_71eeb97e.jpeg" />
     <meta
       property="og:image:alt"
       content="Casa principal, jardines y piscina exterior de Clínica Integral Fortaleza"
@@ -31,7 +31,7 @@
       name="twitter:description"
       content="Orientación confidencial y programas residenciales y ambulatorios de bienestar integral en Chile. Solicita evaluación inicial con nuestro equipo."
     />
-    <meta name="twitter:image" content="/assets/aistudio/foto-3_71eeb97e.jpeg" />
+    <meta name="twitter:image" content="./assets/aistudio/foto-3_71eeb97e.jpeg" />
     <meta
       name="twitter:image:alt"
       content="Casa principal, jardines y piscina exterior de Clínica Integral Fortaleza"
@@ -47,7 +47,7 @@
         ogUrl.setAttribute('property', 'og:url');
         ogUrl.content = canonicalUrl;
         document.head.appendChild(ogUrl);
-        var absoluteImage = window.location.origin + '/assets/aistudio/foto-3_71eeb97e.jpeg';
+        var absoluteImage = new URL('assets/aistudio/foto-3_71eeb97e.jpeg', window.location.href).href;
         var ogImg = document.querySelector('meta[property="og:image"]');
         if (ogImg) ogImg.setAttribute('content', absoluteImage);
         var twImg = document.querySelector('meta[name="twitter:image"]');
@@ -63,7 +63,7 @@
             "name": "Clínica Integral Fortaleza",
             "description": "Orientación confidencial y programas residenciales y ambulatorios de bienestar integral para personas adultas y sus familias en Chile.",
             "telephone": "+56933645558",
-            "image": "/assets/aistudio/foto-3_71eeb97e.jpeg",
+            "image": "./assets/aistudio/foto-3_71eeb97e.jpeg",
             "areaServed": {
               "@type": "Country",
               "name": "Chile"
